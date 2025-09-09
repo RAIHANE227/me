@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raihane Ouldache — Développeuse Web Full Stack</title>
+  <meta name="description" content="Portfolio professionnel de Raihane Ouldache, Développeuse Web Full Stack: HTML, CSS, JavaScript, PHP, Laravel, MySQL." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Devicon for tech icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Raihane Ouldache</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Expériences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Modal: Chatbot IA local -->
+      <div class="modal fade" id="modal-chatbot" tabindex="-1" aria-labelledby="modalChatbotLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalChatbotLabel">Capture — INPED ChatBot</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="assets/img/Chatbot IA local.png" alt="Capture — INPED ChatBot" class="img-fluid rounded" />
+              <p class="small text-secondary mt-2 mb-0">Chatbot RAG/LLM pour assistance aux stagiaires, déployé sur serveur local.</p>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Home -->
+  <header id="home" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-7 reveal">
+          <h1 class="display-5 fw-bold mb-3">Développeuse Web Full Stack</h1>
+           <div class="d-flex gap-2 flex-wrap">
+            <a href="#projects" class="btn btn-primary btn-lg"><i class="bi bi-rocket-takeoff me-2"></i>Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg"><i class="bi bi-envelope me-2"></i>Me contacter</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-5 text-center reveal reveal-delay-1">
+          <div class="hero-card p-4 rounded-4">
+            <div class="avatar mx-auto mb-3">
+              <img src="https://api.dicebear.com/7.x/initials/svg?seed=Raihane%20Ouldache&radius=50&backgroundType=gradientLinear&backgroundColor=b6e3f4,c0aede" alt="Avatar de Raihane" class="img-fluid rounded-circle" />
+            </div>
+            <ul class="list-unstyled text-start small mb-0">
+              <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Bordj Menaiel, Boumerdes, Algérie</li>
+              <li class="mb-2"><i class="bi bi-envelope me-2"></i><a href="mailto:ouldacheraihane@gmail.com" class="link-light">ouldacheraihane@gmail.com</a></li>
+              <li class="mb-2"><i class="bi bi-telephone me-2"></i><a href="tel:+213558788313" class="link-light">+213 558 788 313</a></li>
+              <li><i class="bi bi-globe2 me-2"></i>Arabe (maternelle) · Français (courant) · Anglais (intermédiaire)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section-padding bg-light-subtle">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">About Me</h2>
+          <p class="text-secondary">Je suis passionnée par le développement web full stack, avec une forte base en front-end (HTML, CSS, JS, Bootstrap) et back-end (PHP, Laravel). J'accorde une attention particulière à l'architecture, aux bonnes pratiques, et à l'expérience utilisateur.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 reveal">
+          <div class="card-custom h-100 p-4">
+            <h5 class="mb-3"><i class="bi bi-mortarboard me-2"></i>Éducation</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2"><strong>Master 2 en Technologie de l’Information (2022–2024)</strong> — Université Mohamed Bougara, Boumerdes</li>
+              <li class="mb-2"><strong>Licence en Ingénierie des Systèmes d’Information et Logiciels (2019–2022)</strong> — U. Mohamed Bougara</li>
+              <li><strong>Baccalauréat option Mathématiques (2019)</strong></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 reveal reveal-delay-1">
+          <div class="card-custom h-100 p-4">
+            <h5 class="mb-3"><i class="bi bi-person-lines-fill me-2"></i>À propos</h5>
+            <p class="mb-2">• Développeuse Web Full Stack avec expérience en Laravel et Bootstrap.</p>
+            <p class="mb-2">• Intérêt pour l'IA appliquée (chatbots, NLP) et les solutions de gestion.</p>
+            <p class="mb-0">• Disponible pour des missions freelance et des opportunités à temps plein.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal: Galerie Gestion des stagiaires -->
+      <div class="modal fade" id="modal-stagiaires" tabindex="-1" aria-labelledby="modalStagiairesLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalStagiairesLabel">Galerie — Gestion des stagiaires</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-0">
+              <div id="carousel-stagiaires" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carousel-stagiaires" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carousel-stagiaires" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carousel-stagiaires" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/img/Gestion des stagiaires (1).png" class="d-block w-100" alt="Connexion Direction" />
+                    <div class="carousel-caption d-none d-md-block">
+                      <h6 class="mb-1">Connexion Direction</h6>
+                      <p class="small mb-0">Interface d’authentification pour les directions (DAF, DEP, DEC, DRS).</p>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/img/Gestion des stagiaires (1).jpg" class="d-block w-100" alt="Demande de stage pratique" />
+                    <div class="carousel-caption d-none d-md-block">
+                      <h6 class="mb-1">Demande de stage pratique</h6>
+                      <p class="small mb-0">Formulaire de dépôt de demande par le stagiaire.</p>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/img/Gestion des stagiaires (2).jpg" class="d-block w-100" alt="Confirmation de déconnexion" />
+                    <div class="carousel-caption d-none d-md-block">
+                      <h6 class="mb-1">Confirmation de déconnexion</h6>
+                      <p class="small mb-0">Sécurité et UX lors de la sortie de session.</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-stagiaires" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Précédent</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel-stagiaires" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Suivant</span>
+                </button>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Compétences</h2>
+          <p class="text-secondary">Langages, frameworks, bases de données et outils.</p>
+        </div>
+      </div>
+      <div class="row g-3 g-md-4">
+        <!-- Languages -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-html5-plain colored"></i>
+            <span>HTML5</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-css3-plain colored"></i>
+            <span>CSS3</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-javascript-plain colored"></i>
+            <span>JavaScript</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-php-plain colored"></i>
+            <span>PHP</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-java-plain colored"></i>
+            <span>Java</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-c-plain colored"></i>
+            <span>C</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-cplusplus-plain colored"></i>
+            <span>C++</span>
+          </div>
+        </div>
+        <!-- Frameworks -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-laravel-plain colored"></i>
+            <span>Laravel</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-bootstrap-plain colored"></i>
+            <span>Bootstrap</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-java-plain colored"></i>
+            <span>J2EE</span>
+          </div>
+        </div>
+        <!-- Databases -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-mysql-plain colored"></i>
+            <span>MySQL</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-oracle-original colored"></i>
+            <span>Oracle</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-microsoftsqlserver-plain colored"></i>
+            <span>SQL Server</span>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-git-plain colored"></i>
+            <span>Git</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-github-original"></i>
+            <span>GitHub</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="devicon-gitlab-plain colored"></i>
+            <span>GitLab</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="bi bi-diagram-3"></i>
+            <span>UML</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-item">
+            <i class="bi bi-file-earmark-word"></i>
+            <span>Microsoft Office</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section-padding bg-light-subtle">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Expériences</h2>
+        </div>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h5 class="mb-1">Test Engineer — ADT (Nissan &amp; Renault) avec HH Software Solution <span class="text-secondary">(2025)</span></h5>
+            <p class="mb-1">Réalisation de tests logiciels pour les systèmes utilisés par Nissan et Renault.</p>
+            <p class="mb-2">Utilisation de Jira pour la gestion des bugs, tickets et le suivi des tâches.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge text-bg-warning text-dark"><i class="bi bi-kanban me-1"></i>Jira</span>
+              <span class="badge text-bg-success"><i class="bi bi-check2-circle me-1"></i>QA</span>
+              <span class="badge text-bg-secondary"><i class="bi bi-bug me-1"></i>Tests</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h5 class="mb-1">Développeur Web — IEMA <span class="text-secondary">(2023–2024)</span></h5>
+            <p class="mb-1">Développement front-end en HTML, CSS, JS, Bootstrap et back-end en PHP (Laravel).</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h5 class="mb-1">Ingénieur en Intelligence Artificielle (Stage) — INPED <span class="text-secondary">(2024)</span></h5>
+            <p class="mb-1">Développement d’un chatbot local (NLP, réponses automatisées).</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h5 class="mb-1">Formateur en informatique bureautique <span class="text-secondary">(2022–2025)</span></h5>
+            <p class="mb-1">Formation sur les outils bureautiques.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h5 class="mb-1">Projet de fin d’études <span class="text-secondary">(2022)</span></h5>
+            <p class="mb-1">Application de gestion des stagiaires (Laravel + Bootstrap).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Projets</h2>
+          <p class="text-secondary">Quelques réalisations (images de démonstration).</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.iema.dz%2F?w=800" alt="Capture du site IEMA" class="project-img" loading="lazy" />
+              <div class="project-body">
+                <h5 class="project-title">IEMA — Site institutionnel</h5>
+                <p class="project-text">Participation au développement web (2023–2024).</p>
+                <div class="badges">
+                  <span class="badge text-bg-info text-dark">Bootstrap</span>
+                  <span class="badge text-bg-danger">Laravel</span>
+                </div>
+                <div class="mt-2">
+                  <a class="btn btn-sm btn-outline-primary" href="https://www.iema.dz/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-box-arrow-up-right me-1"></i>Voir le site
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fnew.moderndz.com%2F?w=800" alt="Capture du site ModernDZ (Gestion immobilière)" class="project-img" loading="lazy" />
+              <div class="project-body">
+                <h5 class="project-title">Gestion immobilière — ModernDZ</h5>
+                <p class="project-text">Application web pour la gestion des biens immobiliers.</p>
+                <div class="badges">
+                  <span class="badge text-bg-info text-dark">Bootstrap</span>
+                  <span class="badge text-bg-danger">Laravel</span>
+                </div>
+                <div class="mt-2">
+                  <a class="btn btn-sm btn-outline-primary" href="https://new.moderndz.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-box-arrow-up-right me-1"></i>Voir le site
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        <!-- Project 1: Chatbot IA -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="project-card">
+            <img src="assets/img/Chatbot IA local.png" alt="Capture — INPED ChatBot" class="project-img" loading="lazy" />
+            <div class="project-body">
+              <h5 class="project-title">Chatbot IA local</h5>
+              <p class="project-text">Assistant virtuel déployé en local pour répondre aux FAQ des stagiaires en temps réel.</p>
+              <ul class="mb-2 small text-secondary ps-3">
+                <li>NLP + LLM pour Questions/Réponses sur données internes.</li>
+                <li>Déploiement sur serveur local, accessible sur le réseau interne.</li>
+                <li>Gain de productivité et réduction du temps de recherche d'informations.</li>
+              </ul>
+              <div class="badges mb-2">
+                <span class="badge text-bg-primary">NLP</span>
+                <span class="badge text-bg-dark">LLM</span>
+                <span class="badge text-bg-secondary">Q/A</span>
+                <span class="badge text-bg-info text-dark">JS</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modal-chatbot">
+                <i class="bi bi-image me-1"></i>Voir la capture
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2: App gestion stagiaires -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <img src="assets/img/Gestion des stagiaires (1).png" alt="Capture — Connexion direction" class="project-img" loading="lazy" />
+            <div class="project-body">
+              <h5 class="project-title">Gestion des stagiaires</h5>
+              <p class="project-text">Application Laravel + Bootstrap pour gérer le cycle de stage (PFE, 2022).</p>
+              <ul class="mb-2 small text-secondary ps-3">
+                <li>Authentification par rôles (stagiaire, direction, administrateur).</li>
+                <li>CRUD des stagiaires et gestion des demandes de stage.</li>
+                <li>Gestion des thèmes, réponses et validations.</li>
+                <li>Interface direction avec orientation et suivi.</li>
+                <li>Base de données relationnelle.</li>
+              </ul>
+              <div class="badges mb-2">
+                <span class="badge text-bg-danger">Laravel</span>
+                <span class="badge text-bg-info text-dark">Bootstrap</span>
+                <span class="badge text-bg-success">MySQL</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modal-stagiaires">
+                <i class="bi bi-images me-1"></i>Voir la galerie
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 4: Site associatif -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fraihane227.github.io%2Fmediterraction.org%2Findex.html?w=800" alt="Capture du site MéditerrAction" class="project-img" loading="lazy" />
+            <div class="project-body">
+              <h5 class="project-title">Site pour une association MéditerrAction</h5>
+              <p class="project-text">Association engagée pour l'éducation, la citoyenneté, la laïcité et la diversité culturelle au cœur de Marseille.</p>
+              <div class="badges">
+                <span class="badge text-bg-secondary">HTML</span>
+                <span class="badge text-bg-warning text-dark">CSS</span>
+                <span class="badge text-bg-primary">JS</span>
+              </div>
+              <div class="mt-2">
+                <a class="btn btn-sm btn-outline-primary" href="https://raihane227.github.io/mediterraction.org/index.html" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-box-arrow-up-right me-1"></i>Voir le site
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+       
+        <!-- Project 6: Gestion immobilière (ModernDZ) -->
+       
+        <!-- Project 6: Formation bureautique -->
+        <div class="col-md-6 col-lg-4">
+            <div class="project-card">
+              <img src="assets/img/Sites d’apprentissage – Informatique Bureautique.png" alt="Sites d’apprentissage – Informatique Bureautique" class="project-img" loading="lazy" />
+              <div class="project-body">
+                <h5 class="project-title">Sites d’apprentissage – Informatique Bureautique</h5>
+                <p class="project-text">
+                  Création de sites éducatifs pour l’apprentissage de l’informatique bureautique, 
+                  avec des leçons interactives et des exercices sous forme de questions/réponses.
+                </p>
+                <div class="badges">
+                  <span class="badge text-bg-primary">HTML/CSS</span>
+                  <span class="badge text-bg-secondary">JavaScript</span>
+                  <span class="badge text-bg-success">PHP</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        <!-- Project 7: IEMA site -->
+        
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Contact -->
+  <section id="contact" class="section-padding bg-light-subtle">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Contact</h2>
+          <p class="text-secondary">N'hésitez pas à m'écrire via ce formulaire. Je vous répondrai rapidement.</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="name" name="name" placeholder="Votre nom" required>
+                <div class="invalid-feedback">Veuillez saisir votre nom.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="votre@email.com" required>
+                <div class="invalid-feedback">Veuillez saisir un email valide.</div>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
+                <div class="invalid-feedback">Veuillez saisir votre message.</div>
+              </div>
+              <div class="col-12 d-grid d-sm-flex justify-content-sm-end gap-2">
+                <button type="reset" class="btn btn-outline-secondary">Réinitialiser</button>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+              </div>
+            </div>
+            <div id="formAlert" class="alert d-none mt-3" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-1">© <span id="year"></span> Raihane Ouldache. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  <!-- Back to top button -->
+  <button id="backToTop" class="btn btn-primary rounded-circle" type="button" aria-label="Back to top" title="Haut de page">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+</body>
+</html>
